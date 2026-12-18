@@ -1,0 +1,21 @@
+rooftop|me:stand+radio|wide|Day three of the outbreak. The radio says the last boat leaves tonight, and nobody bitten gets on.
+kitchen|me:sit,june:stand|medium|You have two bottles of water, one can of beans, and June, who lives across the hall.
+kitchen|neighbor:stand+bandage,june:stand|medium|Then your neighbor Cal walks in with a bandage on his arm. He says a can lid cut him.
+kitchen|june:point~angry,neighbor:stand~fear|wide|June doesn't believe him. She wants him locked out before dark.
+hall|neighbor:sit~sad,me:stand|medium|So Cal sits in the hallway. You slide him half the beans under the door.
+bedroom|june:sit~sad|close|That night you notice June eating with her left hand. She is right-handed.
+bedroom|june:stand,me:stand|medium|You ask if she's okay. She says she's tired, and pulls her sleeve down.
+ruins|none|wide|By morning the street below is empty, except for the things that used to live there.
+rooftop|me:stand,june:stand|wide|From the roof you can see the boat. It is ten blocks away.
+river|june:grab~angry|ots|June grabs your shoulder. "Not the river," she says. "They check everybody."
+choice|Trust June~Stay in the building.|*Go to the river~Take your chances.|Water for one more day. A boat for one more hour.
+hall|neighbor:stand+bandage,me:stand|medium|You choose the river. You open the hall door and unwrap Cal's arm. It's a straight, clean cut.
+hall|me:stand~shock|close|Cal was telling the truth. So why was June so sure about the check?
+ruins|me:run,neighbor:run|wide|You run ten blocks with Cal beside you and June far behind, walking.
+river|june:stand~sad,me:stand|medium|At the dock she stops short of the line and shows you her arm. Teeth marks.
+river|june:stand~sad|close|"Day one," she says. "I wanted a few more days where you still looked at me like normal."
+river|neighbor:stand,me:stand+radio|wide|There are two seats left. Cal takes one. The soldier points at you for the other.
+river|me:stand~sad,neighbor:stand|medium|You think about the one bottle of water left upstairs. Then you hand Cal your radio.
+river|june:stand~angry,me:stand|medium|"Get on the boat," June says. You tell her you already made your choice.
+rooftop|june:sit,me:sit|wide|That night you split the last bottle on the roof and watch the boat lights get small.
+rooftop|june:sit~calm,me:sit~calm|medium|She asks how long you think she has. You say long enough to finish the beans.

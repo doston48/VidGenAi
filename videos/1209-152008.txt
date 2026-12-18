@@ -1,0 +1,21 @@
+bedroom|me:sit~tired|wide|I woke up at 2:46 AM because someone was knocking on my closet door.
+bedroom|me:stand~fear|close|The knocking stopped the second I stood up.
+bedroom|me:walk~nervous|auto|I slowly walked toward the closet. Its door was opening by itself.
+bedroom|me:reach~fear|close|I pulled the closet door open. There was nothing inside.
+bedroom|none|wide|Except for a phone lying in the middle of the closet floor.
+bedroom|me:sit~confused|close|I picked it up. The screen lit up with a message from June.
+bedroom|none|close|It said, "Whatever you do, don't look behind you."
+bedroom|me:turn~fear|close|I slowly turned around.
+bedroom|none|wide|A bloody handprint covered the bedroom window. It was on the INSIDE of the glass.
+bedroom|me:stand~terrified|close|Then I heard three knocks coming from the other side.
+hall|me:run~fear|wide|I ran out of my bedroom and into the hallway.
+hall|none|wide|The elevator stood directly in the middle of the hallway. Its doors were wide open.
+hall|me:stand~fear|close|The elevator display changed to floor thirteen. My building only had twelve floors.
+hall|june:run~terrified,me:stand~fear|wide|June came running toward me. She was crying and screaming for me to get away from the elevator.
+hall|june:point~fear,me:turn~fear|medium|She pointed behind me. The elevator was no longer empty.
+hall|none|wide|A tall shadow stood inside, staring straight at us.
+hall|june:run~fear,me:run~fear|wide|June grabbed my hand and we ran toward the stairwell.
+hall|none|close|Behind us, the elevator doors slammed shut.
+hall|none|close|Then the elevator bell rang again.
+hall|none|wide|The display changed to floor twelve.
+choice|*Run upstairs~Find somewhere to hide.|Go back to the elevator~Find out who's inside.|The elevator doors began opening again. What would you do?

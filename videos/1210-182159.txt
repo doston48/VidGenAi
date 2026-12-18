@@ -1,0 +1,9 @@
+genre|scifi
+spaceship|me:stand|wide|Captain Mira arrived at the spaceship bridge and felt tired.
+ruins|crowd:run|wide|Outside, abandoned cars covered the road and people were running through the rain.
+street|none|wide|I looked outside.
+spaceship|me:stand|auto|My phone buzzed!
+hospital|june:stand,me:stand|wide|She entered the hospital wing, terrified of the silence.
+school|me:stand,june:stand|wide|He found a note in the school hallway, but nobody was there.
+spaceship|me:stand~worried|medium|She had one chance to decide.
+choice|Stay on the bridge~Wait for rescue.|*Take the escape pod~Leave now.|Time is running out.

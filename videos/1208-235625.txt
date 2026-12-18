@@ -1,0 +1,32 @@
+black|At 3:17 AM, someone knocks on your bedroom window. You live on the ninth floor.
+bedroom|me:sit~fear|wide|Three slow knocks come from the window. You freeze. Outside, there's nothing but darkness.
+bedroom|me:stand~fear|medium|Your phone lights up. An unknown number sends you a photograph of your bedroom. You are sleeping in the picture.
+black|A second message appears. "Don't wake yourself up."
+bedroom|me:stand~shock|close|You look toward your bed. Your sleeping body is still lying there.
+rule|Never wake the person in your bed|A strange handwritten note appears beneath your bedroom door.
+bedroom|me:stand~fear|wide|The bedroom light flickers. Your sleeping body slowly turns toward you, despite its eyes remaining closed.
+bedroom|none|detail|Three knocks come from inside your wardrobe.|!knocking
+bedroom|me:stand~fear|medium|Your phone vibrates again. A message from your mother. "Honey, are you home? I just saw you outside."
+hall|me:walk~fear|wide|You step into the hallway. Every family photograph has changed. In every picture, you're standing behind your family.
+hall|me:stand~shock|close|One photograph shows your family gathered around a coffin. Your name is written on it.
+rule|Never count the doors in the hallway|A second handwritten rule appears on the wall.
+hall|me:stand~fear|medium|You hear your mother's voice coming from the kitchen. "Come here, sweetheart. I made your favorite."
+kitchen|me:stand~fear|wide|Your mother stands with her back toward you. She is preparing dinner. The television shows a news report about a missing person.
+kitchen|none|detail|The news anchor displays your photograph.|!tv_static
+kitchen|me:stand~shock|close|Your mother stops moving. Without turning around, she whispers, "You weren't supposed to come back."
+kitchen|me:stand~fear|medium|She places two plates on the table. One is empty. The other contains a photograph of you.
+choice|Ask your mother what happened~Demand the truth.|*Run upstairs~Return to your bedroom.|Your mother slowly turns around. Her face looks exactly like yours.
+kitchen|me:stand~shock|close|She smiles. "Finally. You remembered."
+black|Your phone rings. The caller ID says MOM. The woman in front of you is still holding it.
+kitchen|me:stand~fear|medium|A voicemail plays automatically. Your own voice whispers, "Whatever you do, don't let her finish dinner."
+room|me:walk~fear|wide|The dining room is filled with people sitting silently around a table. Every single person has your face.
+room|none|detail|Every chair is occupied except one.|!chair_creak
+room|me:stand~shock|close|A little girl sitting at the end of the table looks up. "You're late. We've been waiting for you to come home for eleven years."
+rule|Never sit in the empty chair|The final handwritten rule appears on the table.
+room|me:stand~fear|medium|Your mother enters carrying a birthday cake. There are eleven candles. She begins singing.
+room|none|detail|All the candles go out at once.|!blow
+room|me:stand~shock|close|Everyone at the table turns toward you. In perfect unison, they whisper, "Make a wish."
+choice|Blow out the candles~See what happens.|*Flip the table~Escape the house.|The little girl begins crying. "Please don't make the same wish again."
+black|At 3:18 AM, the police receive a call from an empty house. A child reports that someone has stolen her family.
+black|When officers arrive, every room is empty. Except for one bedroom window. From the ninth floor, someone is knocking from the outside.
+black|Three slow knocks. Then a voice whispers, "Let me in. I live here."

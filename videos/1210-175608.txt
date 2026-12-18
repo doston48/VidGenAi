@@ -1,0 +1,10 @@
+genre|scifi
+abandoned|me:stand|wide|Captain Leo arrived at the abandoned space station and felt nervous.
+room|me:stand|wide|He walked into the control room, confused by the blinking lights.
+hospital|june:stand,me:stand|wide|Maya entered the hospital hallway, terrified by the sound of footsteps behind her.
+school|me:stand,june:stand|wide|I walked into the old school library and noticed a book lying open on the floor.
+garage|me:stand,june:stand|wide|He picked up a photograph inside the parking garage, but the person in it looked exactly like him.
+just|me:stand,june:stand|wide|They reached the lighthouse just before midnight.
+just|me:stand,june:stand|auto|Suddenly, every light in the building went out.
+office|me:stand,june:stand|wide|A phone began ringing inside the locked office.
+office|me:stand,june:stand|auto|Nobody knew who was calling.

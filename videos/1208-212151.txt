@@ -1,0 +1,33 @@
+bedroom|me:stand|wide|Night one. 11:43 PM. I woke up to a phone vibrating beside my bed. There was a message from an unknown number.
+bedroom|me:phone|close|It said, "You have exactly seventeen minutes. Whatever happens, do not open your front door."
+bedroom|none|detail|A second message arrived. "Rule one. If someone knocks, stay silent."
+hall|none|wide|11:46 PM. Three slow knocks echoed through the apartment.
+hall|none|detail|KNOCK. KNOCK. KNOCK.
+bedroom|me:stand~fear|close|I checked the peephole camera on my phone. Nobody was standing outside.
+bedroom|me:phone|close|Then another message appeared. "Good. It knows you're watching."
+kitchen|me:stand|medium|I walked into the kitchen to grab my flashlight. The clock on the microwave suddenly changed to 11:47.
+kitchen|none|detail|A wet handprint slowly appeared on the outside of the kitchen window.
+kitchen|me:stand~shock|close|I live on the eighth floor.
+hall|none|wide|11:49 PM. Something dragged across the hallway outside my bedroom.
+hall|none|detail|A phone began ringing somewhere outside the apartment.
+bedroom|me:phone|close|My phone lit up. "Rule two. Never answer a phone that rings after midnight."
+bedroom|me:stand~fear|medium|I looked at the time. 11:58 PM.
+hall|none|detail|The ringing stopped.
+hall|none|wide|Then my front door handle slowly turned.
+bedroom|me:stand~fear|close|A voice whispered through the door. "It's me. Open up."
+bedroom|me:phone|close|A new message appeared. "Rule three. If it sounds like someone you know, do not believe it."
+bedroom|me:stand~shock|close|The voice outside was my own.
+hall|none|detail|12:00 AM.
+hall|none|wide|The knocking stopped. Every light in the apartment went out.
+bedroom|me:stand~fear|close|My phone buzzed one last time. "You survived until midnight. Now check under your bed."
+bedroom|none|detail|A slow scratching sound came from beneath me.
+choice|Look underneath the bed~Find out what's hiding.|*Stay completely still~Don't make a sound.|The scratching suddenly stops. Then something whispers your name.
+bedroom|me:stand~fear|close|I chose not to move. The scratching stopped.
+bedroom|none|detail|For almost a minute, there was complete silence.
+bedroom|me:stand~shock|close|Then my phone lit up again. The message wasn't from the unknown number anymore.
+bedroom|none|detail|It was sent from my own phone number.
+bedroom|none|close|The message said, "Thank you for keeping it inside."
+hall|none|wide|Outside my bedroom, the front door slowly opened.
+bedroom|me:stand~fear|close|I heard footsteps enter the apartment.
+bedroom|none|detail|Then I heard my own voice whisper from the hallway.
+bedroom|none|close|"Rule four. Never let yourself see what came inside."

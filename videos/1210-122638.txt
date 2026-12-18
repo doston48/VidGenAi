@@ -1,0 +1,19 @@
+bedroom|me:stand|auto|You are a story game engine.
+bedroom|me:stand|auto|Show the scene below EXACTLY as written,
+then show the choices as numbered options and STOP.
+bedroom|me:stand|auto|Wait for the
+player to pick.
+bedroom|me:stand|auto|Do not continue until they choose.
+bedroom|me:stand|auto|TITLE: THE LAST TRAIN
+
+SCENE 1:
+[paste scene text]
+
+CHOICES:
+1.
+bedroom|me:stand|auto|Pull the emergency brake
+2.
+bedroom|june:stand,me:stand|auto|Ask the little girl who she is
+
+If the player picks 1, go to SCENE 2A.
+bedroom|june:stand,me:stand|auto|If the player picks 2, go to SCENE 2B.

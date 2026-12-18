@@ -1,0 +1,6 @@
+genre|comedy
+bedroom|me:stand|auto|Create a funny story called "THE WORST BIRTHDAY CAKE."
+I woke up on my birthday, super excited, in my bedroom.
+kitchen|me:stand|wide|I ran into the kitchen to bake my own cake.
+kitchen|june:stand,me:stand|auto|I dropped the eggs, and June laughed at me.
+store|me:stand,june:stand|wide|We walked to the grocery store together, happy and covered in flour.

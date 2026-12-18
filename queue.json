@@ -1,0 +1,46 @@
+[
+  {
+    "id": "b7bbddb1",
+    "file": "test.mp4",
+    "title": "Test upload",
+    "description": "#Shorts",
+    "tags": [
+      "test"
+    ],
+    "publish_at": "2026-12-06T04:29:28.083620+00:00",
+    "privacy": "private",
+    "synthetic": false,
+    "status": "posted",
+    "video_id": "Af5elx3VKXk"
+  },
+  {
+    "id": "5d39c942",
+    "file": "yourvideo_clip.mp4",
+    "title": "Nobody tells you this",
+    "description": "#Shorts",
+    "tags": [
+      "podcast",
+      "shorts"
+    ],
+    "publish_at": "2026-12-06T05:45:59.552779+00:00",
+    "privacy": "private",
+    "synthetic": false,
+    "status": "posted",
+    "video_id": "Xzly7gvHyfA"
+  },
+  {
+    "id": "f8088645",
+    "file": "yourvideo_clip.mp4",
+    "title": "make money in gta and its yours",
+    "description": "#Shorts",
+    "tags": [
+      "podcast",
+      "shorts"
+    ],
+    "publish_at": "2026-12-06T06:14:09.910401+00:00",
+    "privacy": "private",
+    "synthetic": false,
+    "status": "posted",
+    "video_id": "wdVaHcj1UFE"
+  }
+]

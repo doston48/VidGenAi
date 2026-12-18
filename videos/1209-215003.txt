@@ -1,0 +1,20 @@
+bedroom|me:stand|auto|I woke up at 3:17 AM to the sound of someone knocking on my bedroom window.
+bedroom|me:stand|auto|I live on the ninth floor.
+bedroom|me:stand|auto|At first, I thought I was dreaming.
+bedroom|me:stand|auto|Then my phone lit up with a message from an unknown number:
+
+"Whatever you do, DO NOT open the curtains."
+
+I slowly turned toward the window.
+bedroom|me:stand|auto|Three more knocks.
+bedroom|me:stand|auto|Then I heard someone whisper my name from the other side.
+bedroom|me:stand|auto|My phone buzzed again.
+bedroom|me:stand|auto|"He's already inside."
+
+I froze.
+bedroom|me:stand|auto|The bedroom door behind me slowly began to open.
+bedroom|me:stand|auto|**WHAT DO YOU DO?**
+
+**A:** Hide under the bed.
+hall|me:stand|auto|**B:** Run into the hallway.
+hall|me:stand|auto|**C:** Turn around and face whatever is inside.

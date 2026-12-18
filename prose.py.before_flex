@@ -1,0 +1,20 @@
+"""Plain English -> scene lines. Each sentence becomes a scene; the renderer reads the rest from the words."""
+import re
+
+PLACES = [("hall", r"elevator|hallway|corridor|apartment door|stairs|staircase|stairwell"), ("kitchen", r"kitchen|fridge|refrigerator|stove|sink"),
+          ("bedroom", r"bedroom|bed\b|closet|wardrobe|nightstand|pillow|dresser|window"), ("rooftop", r"rooftop|\broof\b"),
+          ("river", r"river|dock"), ("woods", r"woods|forest|trees"), ("ruins", r"ruins|zombie|abandoned|rubble|wreck"), ("street", r"street|sidewalk|road|streetlight|\bcar\b")]
+WHO = [("june", r"\b(?:june|jane)\b|\bshe\b|\bher\b"), ("neighbor", r"\bcal\b|neighbou?r"), ("old", r"old man|\bthe man\b"),
+       ("me", r"\bi\b|\bmy\b|\bme\b|main character|narrator|protagonist|\bhe\b|\bwe\b|\bhis\b")]
+
+def to_scenes(text):
+    out, place, present = [], "bedroom", ["me"]
+    for s in filter(None, (x.strip() for x in re.split(r"(?<=[.!?])\s+", text.strip()))):
+        low = s.lower()
+        place = next((p for p, pat in PLACES if re.search(pat, low)), place)
+        named = [w for w, pat in WHO if re.search(pat, low) and w != "me" or (w == "me" and re.search(pat, low))]
+        who = list(dict.fromkeys(named)) or present
+        if "me" not in who and re.search(r"\bhe\b|\bi\b", low): who.insert(0, "me")
+        present = list(dict.fromkeys(who + [p for p in present if p in ("me", "june")]))[:3]
+        out.append(f"{place}|{','.join(f'{w}:stand' for w in present)}|auto|{s}")
+    return "\n".join(out)

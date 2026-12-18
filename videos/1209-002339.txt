@@ -1,0 +1,53 @@
+**THE HOUSE THAT REMEMBERS YOU**
+
+black|At exactly 3:17 PM, someone knocks on your bedroom window. You're on the ninth floor. Nobody should be able to reach it.
+
+bedroom|me:sit~fear|wide|Afternoon sunlight fills your bedroom. Three slow knocks come from the window. When you look outside, there's nobody there. Your phone vibrates. A message from Mom: "Don't open the closet. No matter what you hear."
+
+bedroom|me:stand~fear|wide|Beside your bed stands a large wooden closet. Its doors are slightly open. You hear quiet breathing coming from inside. The closet is clearly visible beside your bed.
+
+rule|Never open the closet|Something inside knows your name.
+
+bedroom|me:look~fear|close|The closet doors slowly creak wider. Inside hangs your old childhood clothing. At the back is a photograph of you standing beside your mother. Someone has scratched out your mother's face.
+
+bedroom|me:walk~fear|wide|Your phone vibrates again. Mom sends another message: "I'm coming upstairs. Whatever happens, don't let the woman inside."
+
+choice|Open the closet~You slowly reach for the wooden door.|*Stay away~You back away from the closet and look toward the bedroom door.|Check the window~You return to the window and look outside.
+
+hall|me:walk~fear|wide|You step into the hall. Family photographs cover the walls. You recognize every face except one: a woman standing behind your family in every photograph. Her face looks exactly like yours.
+
+rule|Never count the doors in the hall|The number changes whenever you look away.
+
+hall|me:look~fear|close|You notice one photograph has been turned around. On its back, someone has written: "She has been pretending to be your mother."
+
+kitchen|me:walk~fear|wide|You walk into the kitchen. Your mother, June, is standing beside the counter. She is physically there, wearing her usual clothes, with her back turned toward you. She slowly faces you and smiles.
+
+kitchen|june:stand~calm|wide|Your mother looks directly at you. "Sweetheart, why did you leave your bedroom? I told you to stay there."
+
+kitchen|me:look~fear|close|You notice something strange. Your mother's reflection in the dark kitchen window isn't smiling. It is staring at you with its mouth wide open.
+
+choice|Ask Mom about the messages~You show her the texts on your phone.|*Stay silent~You pretend everything is normal.|Ask about the photographs~You ask why someone has been appearing in your family pictures.
+
+room|me:walk~fear|wide|Your mother walks into the dining room. A long wooden dining table sits in the center, surrounded by chairs. Your mother stands at the far end, holding a birthday cake with eleven candles.
+
+room|june:stand~calm|wide|Your mother places the cake on the dining table. She walks toward you and gently touches your shoulder. "Make a wish, sweetheart."
+
+room|me:look~fear|close|The cake has a photograph pressed into its frosting. It shows you sleeping in your bedroom. Behind you, the closet door is wide open.
+
+room|june:whisper~fear|close|Your mother leans close and whispers, "You weren't supposed to see her."
+
+black|The front door suddenly slams. Someone outside screams your name.
+
+street|me:look~fear|wide|You look through the front window. Police officers are standing outside the house. One of them is holding the same photograph you found inside the closet.
+
+street|old:stand~fear|wide|An officer enters the house. He asks where your mother is. Before you can answer, he points toward the hall.
+
+hall|me:look~fear|wide|Your mother is standing at the end of the hall. She looks terrified. She raises one finger to her lips, silently telling you not to speak.
+
+hall|june:whisper~fear|close|Your mother says, "Please. Don't tell them I'm here. They aren't looking for me. They're looking for you."
+
+black|A final message appears on your phone. It is from Mom: "I'm outside. Don't trust the woman in the house."
+
+rule|Never trust the person who looks like your mother|One of them has been living in your house for years.
+
+black|Behind the police officer, the closet doors slowly begin to open.

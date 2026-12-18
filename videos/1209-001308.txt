@@ -1,0 +1,32 @@
+black|At 3:17 PM, someone knocks on your bedroom window. You live on the ninth floor.
+bedroom|me:sit~fear|wide|Three slow knocks come from the window. Afternoon sunlight fills the bedroom. Nobody is outside.
+bedroom|me:stand~fear|medium|Your phone lights up. An unknown number sends you a photograph of your bedroom. You are sleeping in the picture.
+black|A second message appears. "Don't wake yourself up."
+bedroom|me:stand~shock|close|You look toward your bed. Your sleeping body is still lying there.
+rule|Never wake the person in your bed|A handwritten note appears beneath your bedroom door.
+bedroom|me:stand~fear|wide|You slowly turn toward the large wooden closet beside your bed. Its doors are slightly open. Something inside is breathing.
+bedroom|none|detail|The closet doors creak open by themselves.|!creaking_door
+bedroom|me:stand~shock|close|Inside the closet hangs a photograph of you sleeping in your bed. On the back, someone has written today's date.
+bedroom|me:stand~fear|medium|Your phone vibrates. A message from your mother appears. "Honey, are you home? I just saw you outside."
+hall|me:walk~fear|wide|You step into the hallway. Every family photograph has changed. In every picture, you're standing behind your family.
+hall|me:stand~shock|close|One photograph shows your mother standing beside a coffin. Your face is inside it.
+rule|Never count the doors in the hallway|A second handwritten rule appears on the wall.
+hall|me:stand~fear|medium|Your mother's voice comes from the kitchen. "Come here, sweetheart. Dinner is ready."
+kitchen|me:stand~fear|wide|The kitchen is empty. A pot is boiling on the stove. Two plates sit on the counter. Your mother is nowhere to be seen.
+kitchen|none|detail|The television suddenly switches to a news report.|!tv_static
+kitchen|me:stand~shock|close|The news anchor displays your photograph. "Missing person reported eleven years ago."
+kitchen|me:stand~fear|medium|A voice whispers directly behind you. "You weren't supposed to come back."
+kitchen|me:turn~shock|close|Your mother is standing behind you. She looks exactly as she did in your childhood photographs.
+kitchen|me:stand~fear|medium|She places a photograph on the counter. It shows you standing inside the bedroom closet. Behind you, someone is smiling.
+choice|Ask your mother what happened~Demand the truth.|*Ask about the closet~Find out what's inside.|Your mother looks toward the hallway. Her expression suddenly changes.
+black|Your mother whispers, "Please tell me you didn't open it."
+room|me:walk~fear|wide|You enter the dining room. A long wooden dining table fills the center of the room. Six chairs surround it. Five people are already sitting there.
+room|me:stand~shock|close|Every person at the table has your face. One of them is wearing your childhood clothes.
+room|none|detail|An empty chair slowly slides away from the table.|!chair_creak
+rule|Never sit in the empty chair|A handwritten rule appears on the dining table.
+room|me:stand~fear|medium|Your mother enters the dining room carrying a birthday cake. She places it in front of you. There are eleven candles.
+room|me:stand~shock|close|She gently touches your shoulder. "Happy birthday, sweetheart. We've been waiting eleven years."
+room|none|detail|The candles suddenly go out.|!blow
+room|me:stand~fear|close|Your mother leans toward your ear. "Now tell me. Which one of us is real?"
+choice|Trust your mother~Take her hand.|*Look at the other five people~Find out who they are.|Everyone at the table begins smiling. Your mother starts crying.
+room|me:stand~shock|close|Your

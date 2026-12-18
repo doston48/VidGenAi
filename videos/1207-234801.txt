@@ -1,0 +1,14 @@
+street|stand|I found a missing poster with my face on it. It said I disappeared tonight, at nine fifteen.
+street|scared|I checked my phone. It was eight fifteen.
+street|stand|Across the bottom, someone had written, do not go home. It was my handwriting.
+room|walk|So I ran to the only person awake, my neighbor June. She did not look surprised.
+room|stand|She opened a drawer. It was full of posters. Same face, same time, different years.
+room|stand|"You always come here first," she said. "Then you ask me for a flashlight."
+room|scared|My mouth was already open. I had been about to ask for a flashlight.
+room|stand|"Who takes me?" I asked. She pointed out the window without looking.
+street|stand|A man in a long coat was stapling a fresh poster to the pole.
+street|walk|Every part of me wanted to run. June said I always run. So I walked straight at him.
+street|scared|He turned around. Gray hair, my crooked nose, and my teal cap.
+street|stand|"I am not hunting you," the old me said. "I have spent forty years trying to warn you."
+street|scared|"Whatever you do," he whispered, "do not take anything she gives you."
+street|scared|I looked down. The flashlight was already in my hand. It was nine fourteen.

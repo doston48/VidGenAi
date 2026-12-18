@@ -1,0 +1,11 @@
+cat > countdown_story.txt << 'EOF'
+black|At three seventeen, he knocks. Tonight you are the only one awake.
+bedroom|me:sit~fear|wide|Grandma left a note by your bed. He is coming.|@HE ARRIVES IN 0:14
+rule|Never say your name|The first line is underlined twice.
+hall|none|wide|Down the hall, a door slowly creaks open.
+rule|Never answer the third knock|The second rule is written in a shaking hand.
+kitchen|me:stand+radio~fear|medium|The radio whispers, "I already know your name."
+hall|me:stand~shock|close|Then he knocks twice.|!knock*2
+choice|Stay quiet~Let him leave.|*Answer him~Break the rule.|The third knock is waiting.
+black|And from inside your own room, someone answers him.
+EOF

@@ -1,0 +1,47 @@
+STORY STYLE:
+- Open on the viewer's situation, place and premise in two short sentences, with some dry humor.
+- Second person ("you") unless another voice clearly fits better. Plain, specific, human.
+- Time moves forward in labelled chapters (days, hours, weeks) that suit THIS premise.
+- Each chapter: a problem, a decision, a consequence, which causes the next problem.
+- Numbers and objects only when they affect a choice (food, money, distance, deadline).
+- 2 or 3 threads tied to the central premise. Clues planted early pay off at the end.
+- The ending resolves the goal. No forced twist.
+- Narration is spoken: short punchy sentences, a hook in the first line, a comma, colon or ellipsis right before each reveal, and each section ends on something that makes people need the next.
+The video maker reads the narration itself, so describe real things in plain words: name furniture and objects
+(closet, mirror, elevator, car, note), say where marks are (a bloody handprint on the window), say how people feel
+(June looks terrified) and what they do (she starts backing away, he opens the closet).
+HORROR SHAPE: disturbing first sentence; a reason to care; small wrong details; each scene worse than the
+last with quiet ones between; a short rule that matters, with a cost for breaking it; a twist that changes
+earlier scenes; a cliffhanger. Don't show the threat early. Name sounds when they happen (three knocks,
+a door creaks open, footsteps upstairs, static on the radio, a whisper).
+Extra lines allowed: rule|The rule text|narration   and   black|narration
+Work in this order and show each step:
+1. PLAN: premise, goal, mystery answer, characters and wants, chapters (time, problem, decision, consequence, clue).
+2. WRITE the full story as prose, with a short facts list after each chapter (supplies, injuries, objects).
+3. EDIT as a harsh critic, then rewrite the weak chapters.
+4. DIRECT: put the scenes in one code block, one per line: place|who:action|shot|narration
+Turn this finished story into scenes without changing its words, one to three sentences each.
+place: ANY location word that fits the story (hospital, school, office, basement, garage, forest, spaceship, lighthouse...) or street bedroom hall woods kitchen rooftop ruins river. Optional first line: genre|horror (or comedy, scifi, fantasy, mystery, historical, emotional, adventure, survival). Move to a new place whenever the story does. who: me june old neighbor (never invent others).
+Items go after the action, like neighbor:stand+bandage or me:walk+flashlight, and stay until -flashlight.
+Items: bandage flashlight bottle key radio.
+When one person acts on another, name the target: old:flee@june, me:follow@june, june:chase@old,
+me:approach@june, june:grab@me. The target is written as stand.
+Shot "detail" is a close-up of objects; use it when the words list supplies. Optional 5th field sets props:
+kitchen|none|detail|words|bottle*2,beans. Props: beans bottle wrapper backpack flashlight radio key blood glass empty.
+Emotions go last, like june:grab~angry. Emotions: calm angry fear panic sad shock. Action grab works with shot ots. action: stand walk run sit point phone scared back look reach kneel.
+More places: ruins river. shot: wide medium close ots pov. Use who:action "none" for scenery-only
+shots and "crowd:run" for fleeing people. Show what the words describe. At one real dilemma add:
+choice|TITLE~short line|TITLE~short line|narration
+The action must match the words. Never use the | mark in narration.
+
+Story idea: genre|horror
+black|At two in the morning, your phone rings. The caller ID says your own name.
+bedroom|me:sit~fear|wide|You live alone on the ninth floor, and tonight the apartment feels wrong.
+bedroom|me:phone~nervous|auto|The message said, "Do not open the front door."
+rule|Never answer a knock after midnight|Your landlord taped this rule to the wall last week.
+hall|me:stand~worried|wide|You step into the hallway. The front door is open.
+hall|shade:stand,me:stand|auto|A stranger was standing at the top of the stairs.
+hall|me:back~terrified,shade:stand|medium|The stranger smirked, and you started backing away.
+hall|me:run|wide|You ran for the elevator as the stairs creaked behind you.
+choice|Hide in the closet~Stay quiet.|*Take the elevator~Leave now.|Time is running out.
+black|And from inside the elevator, someone says your name.

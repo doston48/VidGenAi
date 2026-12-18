@@ -1,0 +1,57 @@
+"""Plain English -> scene lines. Each sentence becomes a scene; the renderer reads the rest from the words.
+Also understands a request wrapped around the story: 'Create a story called "X"' (title), 'CHOICE SCREEN:' + bullets (a choice screen),
+and a quoted line right after 'the screen said:' or 'someone whispered:' (kept in the same scene)."""
+import re
+import places
+
+PLACES = [("hall", r"elevator|hallway|corridor|apartment door|stairs|staircase|stairwell"), ("kitchen", r"kitchen|fridge|refrigerator|stove|sink"),
+          ("bedroom", r"bedroom|bed\b|closet|wardrobe|nightstand|pillow|dresser|window"), ("rooftop", r"rooftop|\broof\b"),
+          ("river", r"river|dock"), ("woods", r"woods|forest|trees"), ("ruins", r"ruins|zombie|abandoned|rubble|wreck"), ("street", r"street|sidewalk|road|streetlight|\bcar\b")]
+WHO = [("june", r"\b(?:june|jane)\b|\bshe\b|\bher\b|little girl|\bgirl\b|\bwoman\b"), ("neighbor", r"\bcal\b|neighbou?r"), ("old", r"old man|\bthe man\b"),
+       ("me", r"\bi\b|\bmy\b|\bme\b|main character|narrator|protagonist|\bhe\b|\bwe\b|\bhis\b")]
+MOVES = [(r"stepped inside|stepped on|boarded|every seat|seat by the window|train (?:started|began) moving|announcement|next stop|emergency brake|conductor", r"train|station|platform|carriage", "train carriage")]
+SPEECH_CUE = r"phone|message|screen|text\b|note|radio|announce|whisper|said|says|read|sign|voice|crackled"
+
+def parts(text):
+    """-> (title, sentences, choice options). Quoted speech is never split."""
+    lines, title, options = [], None, []
+    raw = [l.strip(" \t*-\u2022") for l in text.strip().splitlines()]
+    for i, l in enumerate(raw):
+        if re.match(r"^choice(?: screen)?\s*:?$", l, re.I):
+            options = [o for o in raw[i + 1:] if o][:2]; raw = raw[:i]; break
+    for l in raw:
+        if re.match(r"^(?:create|write|make|generate|tell|give|produce)\b.*", l, re.I):
+            m = re.search(r'["\u201c](.+?)["\u201d]', l); title = m[1].strip(" .") if m else title; continue
+        if l: lines.append(l)
+    out = []
+    for l in lines:
+        guarded = re.sub(r'["\u201c][^"\u201d]*["\u201d]', lambda m: m[0].replace(" ", "\x01"), l)
+        out += [s.replace("\x01", " ").strip() for s in re.split(r"(?<=[.!?])\s+", guarded) if s.strip()]
+    merged = []
+    for s in out:
+        if merged and s[0] in "\"\u201c" and (merged[-1].endswith(":") or re.search(SPEECH_CUE, merged[-1].lower())): merged[-1] += " " + s
+        else: merged.append(s)
+    return title, merged, options
+
+def to_scenes(text):
+    title, sentences, options = parts(text)
+    out, place, present = [], "bedroom", ["me"]
+    if title: out.append(f"black|{title.upper()}.")
+    for s in sentences:
+        low = s.lower(); plain = re.sub(r'"[^"]*"', " ", low)
+        named = places.mentioned(plain)
+        if named: place = named
+        else:
+            moved = next((go for pat, here, go in MOVES if re.search(pat, plain) and re.search(here, place)), None)
+            if moved: place = moved
+            elif place in {k for k, _ in PLACES} | {"room", "bedroom"}: place = next((k for k, pat in PLACES if re.search(pat, plain)), place)
+        named = [w for w, pat in WHO if re.search(pat, plain)]
+        who = list(dict.fromkeys(named)) or present
+        if "me" not in who and re.search(r"\bhe\b|\bi\b", plain): who.insert(0, "me")
+        if re.search(r"\b(?:was|were) gone\b|disappear\w*|vanish\w*", plain): who = [w for w in who if w == "me"] or ["me"]; present = [w for w in present if w == "me"]
+        present = list(dict.fromkeys(who + [p for p in present if p in ("me", "june")]))[:3]
+        out.append(f"{place}|{','.join(f'{w}:stand' for w in present)}|auto|{s}")
+    if options:
+        a, b = (options + ["Do nothing"])[:2]
+        out.append(f"choice|{a}|{b}|What do you do?")
+    return "\n".join(out)

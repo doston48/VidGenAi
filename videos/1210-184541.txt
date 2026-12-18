@@ -1,0 +1,18 @@
+hospital|me:stand|wide|Create an original sci-fi mystery story called "SIGNAL LOST."
+At three seventeen in the morning, I woke up in the hospital corridor.
+hospital|me:stand|auto|The lights were flickering, and nobody was there.
+hall|me:stand|wide|I ran down the hall and reached the elevator.
+hall|me:stand|auto|The elevator doors slowly opened.
+hall|me:stand|auto|It was empty.
+hall|me:stand|auto|I stepped inside and checked my phone.
+garage|me:stand|wide|The screen said: "DON'T GO UP."
+The elevator stopped, and the doors opened onto a parking garage.
+garage|june:stand,me:stand|auto|June was standing next to an old car, staring at me.
+garage|june:stand,me:stand|close|She pointed at me and whispered: "You were never supposed to wake up."
+I backed away, terrified.
+hall|me:stand,june:stand|wide|Then I climbed the stairs to the rooftop.
+hall|me:stand,june:stand|auto|The city below was completely dark.
+hall|june:stand,me:stand|auto|CHOICE SCREEN:
+
+* Jump to the next building
+* Go back and face June

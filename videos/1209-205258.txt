@@ -1,0 +1,4 @@
+hall|me:stand|auto|The elevator doors opened at the end of the hallway.
+bedroom|me:stand|auto|The main character slowly opens the closet in his bedroom.
+bedroom|me:stand|auto|He sees a bloody handprint on the window.
+bedroom|june:stand,me:stand|auto|June looks terrified and starts backing away.

@@ -1,0 +1,25 @@
+bedroom|me:stand|wide|3:17 AM. I woke up because my apartment elevator was moving.
+bedroom|me:phone|close|My phone showed a notification from the building security system. "Someone has entered your floor."
+hall|none|wide|I checked the hallway. Every apartment door was closed. Nobody was there.
+hall|none|detail|The elevator bell rang.
+hall|me:stand~fear|medium|The display above the elevator showed floor seven. But my building only has six floors.
+bedroom|me:phone|close|A message appeared from my neighbor. "Whatever you do, don't let it reach your floor."
+bedroom|none|detail|The elevator began counting down. Six. Five. Four.
+hall|none|wide|The elevator doors opened. The inside was completely dark.
+hall|none|detail|A voice quietly said, "Is anybody home?"
+bedroom|me:stand~fear|close|I backed away from the hallway. Then my apartment doorbell rang.
+bedroom|me:phone|close|My neighbor sent another message. "Rule one. Never answer the elevator after 3 AM."
+bedroom|none|detail|The doorbell rang again. This time, someone knocked from the other side of my bedroom door.
+bedroom|me:stand~shock|close|I live alone.
+hall|none|wide|The hallway lights switched on one by one.
+hall|none|detail|Footsteps approached my apartment.
+bedroom|me:phone|close|A final message appeared. "Rule two. If it reaches your door, pretend you're asleep."
+bedroom|none|detail|Three slow knocks.
+bedroom|me:stand~fear|medium|I held my breath. The doorknob began turning.
+choice|Look through the peephole~Find out who's outside.|*Hide under the bed~Follow the rules.|The knocking stops. Something begins whispering from inside your apartment.
+bedroom|me:stand~fear|close|I stayed hidden. The footsteps slowly moved away.
+bedroom|none|detail|Then my phone vibrated again.
+bedroom|me:phone|close|The security notification said, "Someone has entered your apartment."
+bedroom|me:stand~shock|close|I looked toward my bedroom door. It was still closed.
+bedroom|none|detail|A voice whispered directly behind me.
+bedroom|none|close|It said, "You forgot to check the closet."

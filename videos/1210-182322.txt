@@ -1,0 +1,14 @@
+bedroom|me:stand|wide|A young man named Leo woke up in his bedroom at midnight.
+hall|me:stand|wide|He heard footsteps coming from the hallway.
+street|none|wide|He slowly opened his bedroom door and looked outside.
+hall|me:stand|auto|The hallway was empty.
+kitchen|me:stand|wide|He walked toward the kitchen and noticed that the front door was wide open.
+kitchen|me:stand|auto|A phone was ringing on the kitchen table.
+kitchen|me:stand|auto|He picked it up and heard someone breathing on the other end.
+hall|me:stand|wide|Suddenly, a loud knock came from the bedroom upstairs.
+hall|me:stand|auto|Leo turned around and stared at the staircase.
+hall|me:stand|auto|He heard another knock, followed by three slow footsteps.
+hall|me:stand|auto|His phone vibrated.
+hall|me:stand|auto|A message appeared on the screen: "DON'T GO UPSTAIRS." He looked toward the staircase again.
+hall|me:stand|auto|Someone was standing at the top, completely motionless.
+hall|me:stand|auto|Then the lights went out.

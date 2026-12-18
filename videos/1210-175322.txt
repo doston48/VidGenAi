@@ -1,0 +1,6 @@
+genre|scifi
+spaceship|me:stand|wide|Captain Mira arrived at the spaceship bridge and felt tired.
+hospital|june:stand,me:stand|wide|She entered the hospital wing, terrified of the silence.
+lighthouse|me:stand,june:stand|wide|I walked into the lighthouse.
+school|me:stand,june:stand|wide|He found a note in the school hallway, but nobody was there.
+garage|me:stand,june:stand|wide|They reached the parking garage at midnight.

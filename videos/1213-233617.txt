@@ -1,0 +1,11 @@
+genre|horror
+black|At two in the morning, your phone rings. The caller ID says your own name.
+bedroom|me:sit~fear|wide|You live alone on the ninth floor, and tonight the apartment feels wrong.
+bedroom|me:phone~nervous|auto|The message said, "Do not open the front door."
+rule|Never answer a knock after midnight|Your landlord taped this rule to the wall last week.
+hall|me:stand~worried|wide|You step into the hallway. The front door is open.
+hall|shade:stand,me:stand|auto|A stranger was standing at the top of the stairs.
+hall|me:back~terrified,shade:stand|medium|The stranger smirked, and you started backing away.
+hall|me:run|wide|You ran for the elevator as the stairs creaked behind you.
+choice|Hide in the closet~Stay quiet.|*Take the elevator~Leave now.|Time is running out.
+black|And from inside the elevator, someone says your name.

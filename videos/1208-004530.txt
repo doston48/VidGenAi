@@ -1,0 +1,22 @@
+hall|me:stand,old:stand|medium|My neighbor Walt offered me twenty dollars a night to stand in the hallway at nine and fight with him.
+hall|me:stand|close|I was two weeks late on rent. I asked one question, which was how loud.
+hall|old:point,me:stand|wide|Walt was seventy-six. He handed me a script. I was playing a man who wanted his lawnmower back.
+hall|me:point,old:point|medium|Neither of us owned a lawn. By nine oh two, we were screaming about it.
+hall|june:point,me:stand,old:stand|wide|Then June came out of 3B in her bathrobe and called us both idiots.
+hall|old:point,june:point|medium|She and Walt had hated each other for thirty years. He told her to go back in her cave.
+hall|me:stand,old:stand|medium|When her door slammed, Walt smiled and paid me. I figured I was a weapon in an old war.
+hall|me:walk|wide|For two weeks we fought about soup, parking and the moon. She came out every single time.
+room|june:stand,me:sit|medium|Then June invited me in. She looked exhausted. She said the noise was making her sick.
+room|june:point,me:sit|close|"He wants me to move out," she said. "I'll give you forty a night to stay home."
+room|me:sit|wide|Forty beats twenty. And honestly, it felt like the first decent job I'd had all month.
+room|me:phone|medium|At nine the next night, I sat on my couch and ignored Walt's texts.
+hall|old:point|wide|So he tried it alone. He yelled about the lawnmower at nobody. Her door stayed shut.
+hall|old:reach|medium|Then the yelling stopped, and I heard him pounding on 3B, saying her name.
+hall|me:run,old:reach|wide|I came out. He was shaking. "Last winter she fell," he said. "She was on the floor two days."
+hall|old:stand,me:stand|close|"She won't take a key. She won't take help. But she will always come out to tell me I'm wrong."
+hall|me:reach,old:back|medium|I had sold that for forty dollars. I put my shoulder to her door.
+hall|june:stand,me:back,old:stand|wide|It opened before I hit it. June stood there wearing earplugs, perfectly fine and absolutely furious.
+hall|june:point,old:stand|medium|"You were checking on me?" Walt said he would never. He was still crying when he said it.
+hall|june:stand,old:stand|close|She stared at him a long time. Then she shut the door without a word.
+hall|me:stand,old:sit|wide|The next night, Walt said it was over. We sat on the stairs and didn't make a sound.
+hall|june:point,old:stand,me:stand|medium|At nine oh one, her door flew open. "You're late," she said. "And I want my lawnmower."

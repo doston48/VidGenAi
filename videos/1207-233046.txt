@@ -1,0 +1,14 @@
+street|walk|The last bus left me outside the Marlow Hotel at midnight. The driver would not look at the building.
+street|stand|Nine floors, and only one window was lit. As I watched, someone inside it waved at me.
+room|stand|The lobby was warm and empty. A brass bell sat on the desk beside a key with my name on it.
+room|scared|I had not made a reservation. I had not told anyone I was coming.
+room|stand|A note under the key said, Welcome back, Eli. Please do not be late this time.
+room|walk|I should have left. But the rain was getting worse, and my phone had one percent left.
+room|stand|Room nine was small and clean. My favorite blanket was folded on the bed.
+room|scared|I lost that blanket when I was seven years old.
+room|walk|I checked the closet, the drawers, and under the bed. Behind the lamp I found a stack of photographs.
+room|stand|Every photo showed this room. Every photo showed me, asleep, wearing different clothes.
+room|scared|There were forty of them. The last one showed me in the jacket I had on right now.
+street|stand|I looked out the window. The bus stop was gone, and so was the road.
+street|scared|Down below, someone in a teal cap was stepping off a bus. He looked up at my window.
+room|scared|It was me. And before I could stop myself, I waved.

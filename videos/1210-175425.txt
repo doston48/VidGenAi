@@ -1,0 +1,42 @@
+hall|me:stand|wide|**STORY TITLE: SOMEONE IS IN MY HOUSE**
+
+**Genre:** Suspense / Mystery / Horror
+
+**Story:**
+
+I woke up at 2:46 AM because I heard someone walking downstairs.
+hall|me:stand|auto|At first, I thought it was my family.
+hall|me:stand|auto|But then I remembered I was home alone.
+bedroom|me:stand|wide|I grabbed my phone and slowly opened my bedroom door.
+hall|me:stand|wide|The hallway was completely dark.
+hall|me:stand|auto|I heard three footsteps coming from the stairs.
+hall|me:stand|auto|Then my phone lit up.
+hall|me:stand|close|A message from an unknown number appeared:
+
+"STAY IN YOUR ROOM."
+
+I froze.
+hall|me:stand|auto|Another message arrived.
+hall|me:stand|auto|"YOU LEFT THE FRONT DOOR OPEN."
+
+I slowly looked toward the stairs.
+hall|me:stand|auto|The front door was wide open.
+hall|me:stand|auto|But something was standing outside.
+hall|me:stand|auto|I couldn't see its face.
+bedroom|me:stand|wide|I quickly stepped backward into my bedroom and locked the door.
+bedroom|me:stand|auto|Then I heard a phone ringing.
+bedroom|me:stand|auto|It was coming from underneath my bed.
+bedroom|me:stand|auto|I looked down.
+bedroom|me:stand|auto|My own phone was still in my hand.
+bedroom|me:stand|auto|The ringing underneath the bed stopped.
+bedroom|me:stand|auto|Then a voice whispered from the other side of my bedroom door:
+
+"Can you let me in?"
+
+But it sounded exactly like me.
+bedroom|me:stand|auto|**CHOICE SCREEN:**
+
+1.
+bedroom|me:stand|auto|Look underneath the bed.
+bedroom|me:stand|auto|2.
+bedroom|me:stand|auto|Open the bedroom door.

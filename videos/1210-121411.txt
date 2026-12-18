@@ -1,0 +1,36 @@
+bedroom|me:stand|auto|Create an original suspenseful mystery story called **"THE LAST TRAIN."**
+
+I was waiting alone at the train station when the final train arrived.
+bedroom|me:stand|auto|The doors opened, but nobody got off.
+bedroom|me:stand|auto|I stepped inside.
+bedroom|me:stand|auto|Every seat was empty except one.
+bedroom|me:stand|auto|A little girl sat by the window, staring directly at me.
+bedroom|me:stand|auto|I looked away for a second.
+bedroom|june:stand,me:stand|auto|When I looked back, she was gone.
+bedroom|june:stand,me:stand|auto|The train started moving.
+bedroom|me:stand,june:stand|auto|I checked my phone.
+bedroom|me:stand,june:stand|auto|No signal.
+bedroom|me:stand,june:stand|auto|No internet.
+bedroom|me:stand,june:stand|auto|Just one new message from an unknown number.
+bedroom|me:stand,june:stand|auto|"GET OFF AT THE NEXT STOP."
+
+I looked out the window.
+bedroom|me:stand,june:stand|auto|There were no lights outside.
+bedroom|me:stand,june:stand|auto|No buildings.
+bedroom|me:stand,june:stand|auto|Just darkness.
+bedroom|me:stand,june:stand|auto|Then the train announcement crackled.
+bedroom|me:stand,june:stand|auto|"Next stop...
+bedroom|me:stand,june:stand|auto|your home."
+
+My stomach dropped.
+bedroom|me:stand,june:stand|auto|I had never told anyone where I lived.
+bedroom|me:stand,june:stand|auto|Suddenly, someone whispered behind me:
+
+"Don't get off."
+
+I slowly turned around.
+bedroom|me:stand,june:stand|auto|The little girl was sitting in the seat behind me.
+bedroom|june:stand,me:stand|auto|And she was smiling.
+bedroom|june:stand,me:stand|auto|**CHOICE SCREEN:**
+- Pull the emergency brake
+- Ask the little girl who she is

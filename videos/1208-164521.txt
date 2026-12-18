@@ -1,0 +1,23 @@
+rooftop|me:stand+radio|wide|Day six. The radio has been repeating the same message for three hours. "Do not open your doors after sunset."
+kitchen|me:stand,june:sit|medium|June is counting our supplies. Three cans of food, two bottles of water, and one dying flashlight.
+kitchen|me:stand,june:stand|close|She stops counting when she hears three knocks coming from inside the apartment wall.
+hall|me:stand,june:stand|wide|The hallway is empty. But someone's apartment door is slowly swinging open.
+hall|me:point~fear,june:stand~shock|medium|There are muddy footprints leading out of the apartment. None leading back in.
+bedroom|me:stand,june:sit|medium|June tells you the old man next door disappeared yesterday. His shoes are still beside his bed.
+bedroom|me:stand+flashlight,june:stand|close|You find a small radio underneath his mattress. It's still switched on.
+bedroom|none|detail|A voice whispers through the static. "They're already upstairs."
+hall|me:run,june:run|wide|You and June rush toward the stairwell together. Something slams against a door behind you.
+stairs|me:run,june:run|medium|The emergency lights flicker. There are wet handprints all over the walls.
+rooftop|me:stand,june:stand|wide|You reach the roof. The neighboring building is only a few feet away.
+rooftop|me:point,june:stand~fear|medium|Across the gap, a little girl is waving a flashlight from the opposite roof.
+rooftop|me:stand+radio,june:stand|close|The radio suddenly crackles. "Do not follow the lights. They are not survivors."
+choice|Follow the flashlight~Jump to the neighboring roof.|*Stay with June~Find another way down.|The flashlight goes dark. Then someone waves from the building behind you.
+rooftop|me:stand,june:stand|wide|You decide to stay. June finds an old maintenance ladder leading toward the lower floors.
+stairs|me:stand,june:stand|medium|Halfway down, you notice a backpack sitting on a step. It's covered in fresh blood.
+stairs|me:stand+flashlight,june:stand~fear|close|Inside the backpack is a family photograph and a key with your apartment number written on it.
+hall|me:stand,june:stand|wide|You return to your floor. Your apartment door is open.
+kitchen|me:stand,june:stand|medium|The three cans of food are still there. But one of the water bottles is missing.
+kitchen|me:stand~shock,june:stand~fear|close|June slowly points toward the kitchen window. Someone is standing outside it.
+kitchen|none|detail|Three knocks hit the glass.
+kitchen|me:stand,june:stand|medium|The radio turns on by itself. A familiar voice says, "You shouldn't have stayed."
+rooftop|me:stand~fear,june:stand~fear|wide|Then every light in the building goes out at once.

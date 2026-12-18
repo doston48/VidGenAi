@@ -1,0 +1,13 @@
+room|me:phone|close|My sister left me a voicemail tonight. We buried her in April.
+room|me:sit|wide|She said, "I only get one minute, so do not cry. Just walk."
+street|me:run|wide|I did not even grab a coat.
+street|me:phone|medium|"Go past the bakery," she said. "Do not look at the man by the lamp."
+street|me:stand,old:point|wide|I looked. He was pointing at me.
+woods|me:run|medium|I ran until the street turned into trees.
+woods|me:kneel|close|"Dig where we hid things," she said. I had forgotten. She had not.
+woods|me:kneel|wide|Inside the tin was a hospital bracelet. It had my name on it. Dated April.
+woods|me:back,old:stand|wide|"She did not die in that crash," the man said behind me.
+woods|me:scared|close|"You did. She calls every night, and every night you forget."
+hall|me:walk|wide|Then I was standing outside her apartment. Her light was on.
+hall|me:reach,june:stand|medium|She opened the door and looked right through me.
+room|june:phone,me:look|medium|She was holding her phone, crying. "I only get one minute," she said.

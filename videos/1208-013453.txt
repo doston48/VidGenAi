@@ -1,0 +1,35 @@
+flat|me:stand|wide|You live on the 24th floor. You always hated the elevator. Tonight, you're going to miss it.
+flat|me:phone|close|At 10:16, every phone in the building receives the same alert. "Remain indoors. Do not approach anyone asking for help."
+window|me:stand|wide|Outside, cars are abandoned in the middle of the road. People are running through the rain, and something is chasing them.
+hall|june:reach|medium|Your neighbor June is knocking on doors. Her blue scarf is soaked, and there's blood on her sleeve.
+flat|me:stand|close|You recognize her. You almost open the door. Then she starts whispering your name.
+flat|me:reach|medium|You fill the bathtub, every bottle, and every cooking pot before the building loses its water.
+kitchen|me:stand|close|You count your food. Twelve days if you eat normally. Twenty if you barely eat.
+flat|me:sit|medium|Day two. The electricity starts flickering. Somewhere downstairs, an alarm keeps going off.
+hall|me:reach|wide|You push a wardrobe against the front door. Then you turn off every light.
+window|me:stand|wide|Day four. The power dies completely. The elevators stop, the taps run dry, and the hallway goes silent.
+flat|me:stand|close|Then three slow knocks come from inside your bedroom wall.
+bedroom|me:reach|medium|You move the wardrobe and discover a maintenance panel behind it.
+bedroom|me:reach|close|You tap the metal three times. Someone taps back. Three times.
+bedroom|me:stand|close|You have a survivor in the apartment next door. And apparently, they've been listening.
+window|me:stand|wide|Day seven. Across the street, a rooftop billboard suddenly lights up. Two words appear. "STAY UP."
+window|me:reach|medium|You flash your phone screen toward it. A figure flashes back from behind the billboard.
+bedroom|me:stand|medium|Your neighbor starts tapping again. This time, the message is longer. Four knocks. A pause. Two knocks.
+bedroom|me:reach|close|You tap back. The reply comes immediately. "ROOF. WATER."
+flat|me:stand|close|You remember the building has a storage tank above the top floor. But the only stairs go through the infected hallway.
+flat|me:phone|medium|Day eleven. A radio you found in a drawer picks up a broadcast. "Rescue boats are waiting at the river."
+flat|me:stand|close|The message repeats every ten minutes. Same voice. Same words. Same strange clicking sound at the end.
+bedroom|june:stand,me:stand|medium|June finally opens the maintenance panel. She looks exhausted, but she's alive.
+bedroom|june:point|close|"Don't go to the river," she whispers. "I saw what happened to the last people who followed that message."
+flat|me:stand|medium|Day fourteen. Your food is almost gone. You decide the roof is the only chance you have.
+hall|me:reach|wide|You trigger the fire alarm on the floor below. The infected turn toward the noise.
+hall|me:walk|medium|You and June slip into the stairwell and climb as quietly as you can.
+roof|me:stand,june:stand|wide|The roof door opens. A huge water tank stands beside a row of antennas. For the first time in weeks, you can breathe.
+roof|me:reach|close|The tank is almost full. But someone has scratched a message into its metal surface.
+roof|me:stand|close|It says, "THE RADIO IS NOT A RESCUE SIGNAL."
+roof|june:point|medium|June points toward the river. Several boats are moving through the dark. None of them have lights.
+roof|me:stand|wide|Then every radio in the city turns on at once.
+roof|me:phone|close|The same calm voice speaks again. "Survivors on rooftops, please make yourselves visible."
+roof|june:stand,me:stand|close|June slowly turns toward you. She has heard that voice before.
+roof|june:point|close|"That's not a rescue team," she says. "That's what called them here."
+roof|me:stand|wide|Across the city, hundreds of rooftop lights switch on. And below them, the streets begin to move.

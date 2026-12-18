@@ -1,0 +1,90 @@
+flat|me:stand|wide|You live on the 30th floor. Until tonight, the biggest problem with your apartment was the rent.
+flat|me:phone|close|At 9:40, every phone in the building screamed at once. The emergency alert said, "Stay inside. Lock your doors. Do not help the injured."
+window|me:stand|wide|Thirty floors below, the street was full of people running. Some were running away. Others were chasing them.
+hall|neighbor:reach|medium|Your neighbor started knocking on every door. His arm was wrapped in a bloody bandage.
+flat|me:stand|close|You watched through the peephole. He looked directly at your door. You didn't open it.
+flat|me:reach|medium|First problem. Water. The building pumps it upstairs using electricity. When the power dies, the top floors lose water first.
+bathroom|me:reach|medium|You filled the bathtub, every pot, every bottle, and both sinks. One person needs about a gallon a day.
+bathroom|me:stand|close|You had enough water for six weeks. You thought that was plenty.
+window|me:stand|wide|By morning, the sirens had stopped. Somehow, that was worse.
+kitchen|me:reach|medium|Day one. You counted the food. Eleven days if you ate normally. Twenty-five if you rationed.
+kitchen|me:sit|close|You made a list. Fridge first. Freezer next. Cans last. From now on, everything was a number.
+hall|neighbor:stand|wide|The neighbor was still outside. He hadn't moved. He was standing perfectly straight, facing your door.
+flat|me:phone|close|You called emergency services. No signal. You tried the building manager. Nothing.
+flat|me:stand|medium|Day three. At noon, the electricity died. The lights went out, the refrigerator stopped, and the taps coughed dry.
+hall|me:reach|wide|The elevators stopped working. Whatever was downstairs could still use the stairs.
+flat|me:reach|medium|You pushed the couch against the front door. Then the bookshelf. Then the dining table.
+flat|me:sit|close|You remembered something important. Noise was a dinner bell. No music. No shouting. No unnecessary footsteps.
+window|me:stand|wide|Day five. From the 30th floor, you could see the whole city. Three buildings were burning.
+window|me:point|medium|Then you noticed the smoke coming from your own building. Floor eleven.
+flat|me:reach|close|Smoke rises. You soaked towels and pushed them against the bottom of the front door.
+flat|me:sit|medium|You spent the next six hours listening to people moving somewhere below you.
+flat|me:stand|wide|By night, the fire had burned itself out. You had lost four gallons of water trying to keep the smoke away.
+window|me:stand|wide|Day nine. It rained. You put every bowl and cooking pot on the window ledge.
+flat|me:reach|medium|You collected three gallons. It felt like winning the lottery.
+window|me:stand|close|Across the street, someone had painted two words on the roof of the bank. You needed binoculars to read them.
+window|me:phone|close|The message said, "COUNT THEM."
+hall|me:stand|close|You looked through the peephole. Yesterday, there had been four infected people outside.
+hall|me:stand|medium|Today, there were nine. Every single one was facing your apartment.
+bathroom|me:stand|close|Then something knocked twice from inside the bathroom wall.
+bathroom|me:reach|medium|You grabbed a frying pan. The knocking came again. Two knocks. Then three.
+bathroom|me:reach|close|It wasn't coming from the bathroom. It was coming from the pipes behind the wall panel.
+bathroom|me:reach|medium|There was a service shaft running between every apartment on your side of the building.
+bathroom|me:reach|close|You tapped three times with a spoon. You waited. Three knocks came back.
+bathroom|me:stand|close|For the first time in ten days, you knew somebody else was alive.
+kitchen|me:stand|medium|Day eleven. The toilet had stopped working eight days ago. You had to start using bags and a sealed bucket.
+kitchen|me:stand|close|You had thirty-three gallons of water left. Fourteen days of food. If you were careful.
+window|me:stand|wide|Day thirteen. You finally saw the person in the apartment next door. A woman wearing red glasses.
+window|woman:stand|medium|She opened her window at the same time you did. You were only three meters apart, but there was no way to reach her.
+window|me:reach,woman:reach|wide|You tied a rope to a bucket and used a coat hanger to guide it between the windows.
+window|me:reach,woman:reach|medium|She sent back a radio and a bag of batteries. You sent her a full jug of water.
+flat|me:stand|close|Two people meant twice the supplies disappearing. But at least you weren't alone anymore.
+flat|me:phone|medium|Day fifteen. The radio finally picked up a broadcast. Survivors were gathering at the stadium.
+flat|woman:stand,me:stand|medium|The voice said to come on foot and bring nothing. The woman wanted to go.
+flat|me:stand|close|You thought about the hallway. Then you thought about the stairs. Neither option looked good.
+window|me:reach|medium|Day seventeen. The bank roof had another message. This time, it said one word. "ROOF."
+window|me:reach|close|You used a shaving mirror to flash sunlight toward the building. Three flashes.
+window|me:stand|medium|A figure on the bank roof flashed back twice. Someone was watching you.
+hall|me:stand|wide|Day nineteen. You counted twenty-three infected outside your apartment. They never left.
+hall|infected:reach|medium|At night, they started leaning against your door. Then the handle began to move.
+flat|me:reach|close|You braced the door with a plank from the bed. It might buy you a few days. It would not last forever.
+bathroom|me:stand|medium|Day twenty-one. Fifteen gallons of water. Eight days of food. You were running out of time.
+bathroom|me:point|close|Then you remembered the building's fire suppression system. There was a huge water tank on the roof.
+bathroom|me:stand|medium|The roof was four floors above you. The stairs were full. But the service shaft went all the way up.
+bathroom|woman:stand,me:stand|medium|The woman tapped on the pipes. You tapped back. She understood immediately.
+flat|me:reach|medium|First, you needed to get the infected away from the hallway.
+flat|me:phone|close|You set an alarm on your phone and placed it inside a metal rubbish bin.
+hall|me:reach|medium|Then you dropped the bin down the rubbish chute.
+hall|infected:turn|wide|Thirty floors below, the alarm started ringing. Every infected person in the hallway turned toward the sound.
+hall|infected:walk|wide|Twenty-three became twelve. Then eight. Then four.
+bathroom|me:reach,woman:reach|medium|You opened the service shaft. The woman climbed in first. You followed.
+shaft|me:reach,woman:reach|wide|The shaft was covered in dust and pipes. An iron rung appeared every half meter.
+shaft|me:reach|close|You kept three points of contact. One mistake meant falling thirty floors.
+shaft|woman:reach|medium|Four floors later, you reached a metal hatch. It wasn't locked.
+roof|me:stand,woman:stand|wide|Day twenty-four. You pushed the hatch open and stepped into the sunlight.
+roof|me:stand|wide|There it was. A steel water tank the size of a bus.
+roof|me:reach|close|The gauge showed half full. Thousands of gallons. Water was finally solved.
+roof|woman:stand,me:stand|medium|Food was not. You had enough for two days, maybe three.
+roof|me:reach|wide|You painted a message across the roof in letters big enough to see from the street.
+roof|woman:point,me:stand|medium|The person on the bank roof waved both arms. Then pointed repeatedly at their ear.
+roof|me:stand|close|You couldn't understand what they were trying to tell you.
+roof|me:sit,woman:sit|wide|Day twenty-five. The first night on the roof nearly killed you. The wind stole your body heat faster than you expected.
+roof|me:reach,woman:reach|medium|You built a small shelter beside the tank using vent covers, cardboard, and a torn tarpaulin.
+roof|me:sit,woman:sit|close|You slept for four hours. It felt like a holiday.
+roof|me:stand|wide|Day twenty-seven. The bank roof was empty. A paint can lay on its side.
+roof|me:reach|close|Someone had started another message. Only three words were visible. "DO NOT TRUST."
+roof|me:phone|medium|The radio kept repeating the same announcement. The stadium was safe. Survivors should come immediately.
+roof|woman:point,me:stand|medium|The woman wanted to follow the broadcast. You wanted to know what the message on the bank roof meant.
+roof|me:stand|wide|Day twenty-eight. You watched pigeons landing on the water tank every evening.
+roof|me:sit|close|You were both eating half a tin of beans a day. Your bodies were getting weaker.
+roof|woman:stand,me:stand|medium|You looked at the pigeons. Then you looked at each other. Neither of you said anything.
+flat|infected:reach|wide|Day thirty. Your apartment door finally gave way.
+flat|infected:walk|medium|The infected poured inside. They found the empty room, the broken furniture, and the food you had left behind.
+roof|me:sit,woman:sit|wide|Four floors above them, you sat beside the open hatch with everything heavy you could find piled around you.
+roof|me:stand|close|You had two days of food left. An entire city of infected people below you.
+roof|woman:point|medium|Then a light appeared on the bank roof. Someone had returned.
+roof|me:stand|close|The message was finished. Five words. "DO NOT TRUST THE RADIO."
+roof|woman:phone,me:stand|close|The woman slowly looked down at the radio in her hands.
+roof|woman:phone|close|It crackled. Then the same voice came through again.
+roof|me:stand,woman:stand|close|Only this time, it wasn't announcing the stadium.
+roof|woman:phone|close|"We know you're on the roof."

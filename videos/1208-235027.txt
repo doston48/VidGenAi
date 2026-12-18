@@ -1,0 +1,22 @@
+black|At 11:48 PM, the last train arrives. Nobody gets off. Nobody is supposed to be on it.
+bedroom|me:sit~fear|wide|You wake up to a phone vibrating beside your bed. A text from your brother. "Whatever happens, do NOT get on the train."
+rule|Never enter the last train|The message arrives with a second text. "I'm already on it."
+black|Your phone rings. The caller ID says YOUR NUMBER.
+hall|me:stand~shock|wide|You step into the hallway. Every apartment door is open. Every television is showing the same empty train station.
+kitchen|me:stand~fear|medium|Your phone buzzes again. A message appears on the screen. Your brother sends a picture of the station. Someone is standing behind him.
+rule|Never look at the passenger in the red coat|The second rule appears beneath the photograph.
+street|me:stand~fear|wide|Outside, the entire street is empty. Rain pours down. In the distance, the station clock reads 11:48.
+street|none|detail|A train horn echoes through the darkness.|!train_horn
+street|me:stand~shock|close|Your phone rings again. This time, your brother is whispering. "I'm standing right behind you."
+choice|Turn around~Find out who's there.|*Run to the station~Get away from the voice.|The station lights flicker on. The train doors open.
+street|me:run|wide|You run toward the station. Behind you, footsteps follow at exactly the same speed.|!footsteps
+room|me:stand~fear|wide|The station is completely empty. Except for one red coat sitting on a bench.
+room|none|detail|The departure board changes. LAST TRAIN. PASSENGERS: 2.
+room|me:stand~shock|close|A voice comes from the speakers. "Passenger number two, please board."
+room|none|detail|The train doors slide open with a metallic screech.|!train_doors
+room|me:stand~fear|medium|Inside, your brother sits alone. His face is pale. He points at the window.
+room|none|detail|Your reflection is smiling. You aren't.
+rule|Never trust the reflection|The final rule appears on the train window.
+room|me:stand~shock|close|Your brother grabs your arm. "You weren't supposed to come. It knows what you look like now."
+choice|Pull your brother off~Get out together.|*Look at the window~Find out what it wants.|The train begins moving. Someone in the red coat stands up.
+black|At 11:49 PM, the station camera records the train leaving. There are no passengers inside. But someone is waving from the window.
